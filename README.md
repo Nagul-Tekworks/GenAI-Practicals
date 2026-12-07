@@ -32,6 +32,8 @@ The user should be able to select:
 - Output format
 - Language
 
+# 3. AI Question & MCQ Generator
+
 1. Project objective
 Build an AI-powered application that generates questions and multiple-choice questions (MCQs) based on a topic or provided study material.
 
