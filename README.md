@@ -31,3 +31,28 @@ The user should be able to select:
 - Summary length
 - Output format
 - Language
+
+1. Project objective
+Build an AI-powered application that generates questions and multiple-choice questions (MCQs) based on a topic or provided study material.
+
+The user should be able to select:
+- Topic or source text
+- Number of questions
+- Question type
+- Difficulty level
+- Number of options
+- Whether explanations are required
+Example input:
+Field	Selection
+Topic	Python Programming
+Questions	5
+Question Type	MCQ
+Difficulty	Beginner
+Options	4
+Explanation	Yes
+
+Expected output:
+1. What is Python?
+2. Which keyword is used to define a function in Python?
+3. Which data type is immutable in Python?
+Each question should have options, the correct answer and an explanation.
